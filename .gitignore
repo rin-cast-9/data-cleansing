@@ -14,8 +14,12 @@
 *.toc
 *.vrb
 
+# R / RStudio
+.Rproj.user/
+
 # os
 .DS_Store
 
 # archives
 *.zip
+.Rproj.user
